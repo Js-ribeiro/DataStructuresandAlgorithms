@@ -1,6 +1,16 @@
 #include <stdio.h>
 
-
+float realizarDeposito(float saldo)
+{
+    float valorDeposito;
+    float vD = valorDeposito;
+    float s = saldo;
+    printf("Valor do deposito: ");
+    scanf("%f", &vD);
+    s += vD;
+    printf("\nDeposito feito com sucesso");
+    return s;
+}
 float realizarSaque(float saldo)
 {
     float valorSaque;
