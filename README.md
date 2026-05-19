@@ -1,6 +1,10 @@
 # DataStructuresandAlgorithms
 
 Caixa Eletrônico – Grupo 101
+integrantes:
+Alan otalvaro RM:571794
+João Pedro Ribeiro Santos RM:570562
+Gabriel de Paula Santos RM:573195
 
 O programa simula um caixa eletrônico com operações básicas de saldo, saque e depósito.
 
@@ -13,7 +17,7 @@ Realizar Saque → Permite retirar um valor do saldo, desde que haja fundos sufi
 Realizar Depósito → Adiciona um valor ao saldo.
 Sair → Encerra o programa.
 
-Estrutura do Código: 
+Estrutura do Código:
 
 exibirMenu → Mostra as opções disponíveis ao usuário.
 consultarSaldo → Exibe o saldo atual formatado.
