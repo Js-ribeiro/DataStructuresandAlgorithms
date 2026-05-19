@@ -1,5 +1,16 @@
 #include <stdio.h>
-
+void exibirMenu()
+{
+    printf("\n============================\n");
+    printf(" CAIXA ELETRONICO GRUPO 101\n");
+    printf("=============================\n");
+    printf("1 - Consultar Saldo\n");
+    printf("2 - Realizar Saque\n");
+    printf("3 - Realizar Deposito\n");
+    printf("0 - Sair\n");
+    printf("============================\n");
+    printf("Escolha uma opcao: ");
+}
 float realizarDeposito(float saldo)
 {
     float valorDeposito;
@@ -62,5 +73,3 @@ int main()
     } while (op != 0);
     return 0;
 }
- 
- 
